@@ -28,6 +28,9 @@ Since monks also had access to classic literature on astronomy, mathematics and 
 1.1 Objectives of Mechanical Clock
 |SI.No|Objectives|
 |--|--|
-|01|Portable|
-|02|Placed on wall|
+|01|Wall Clock|
+|02|Portable|
 |03|Alarm clock|
+
+1.2 
+The Mechanical clock can be placed on wall and it is portable.It is designed in such way that it has Alarm system in it.
