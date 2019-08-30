@@ -28,4 +28,4 @@ Objectives Table:
 |_ _|_ _|
 |01|Portable|
 |02|Placed on wall|
-|03|Alarm
+|03|Alarm clock|
