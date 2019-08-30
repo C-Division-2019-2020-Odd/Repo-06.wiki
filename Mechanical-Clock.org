@@ -26,8 +26,8 @@ Since monks also had access to classic literature on astronomy, mathematics and 
 
 
 1.1 Objectives of Mechanical Clock
-|SI.No|Objectives.   |
-|_|_|
+|SI.No|Objectives|
+|--|--|
 |01|Portable|
 |02|Placed on wall|
 |03|Alarm clock|
