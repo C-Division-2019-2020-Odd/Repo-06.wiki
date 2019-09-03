@@ -44,3 +44,8 @@ The Mechanical clock can be placed on wall and it is portable.It is designed in 
 |03|cost of the clock
 |04|size of the machine
 Designing the mechanical which is of the medium size,round shape.it should be a digital clock.the cost of the clock should not exceed 2000.The size of the machine should be minimum
+1.4 Functions of mechanical clock
+|SI.NO|FUNCTOINS|
+|--|--|
+|01|Alaram clock|
+|02|showing of time|
