@@ -20,7 +20,7 @@
 |08|Do you want pendulum?|--|--|
 |09|Do you want to display the date?|--|--|
 |10|What should be the material of body(fibre/metal)?|--|--|
-|11|should we prepre only machine /whole clock|--|--|
+|11|should we prepare only machine /whole clock|--|--|
 |12| Should it be battery based or electric based?|--|--|
 
 
