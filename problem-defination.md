@@ -52,5 +52,5 @@
 
 |SI.NO|Functions|
 |--|--|
-|01|sowing time|
+|01|Showing time|
 
