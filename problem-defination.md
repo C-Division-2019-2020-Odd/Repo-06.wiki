@@ -17,14 +17,14 @@
 |05|Whether the clock should be analog or digital?|Digital|Objective|
 |06|Do you need alarm in it?|No|objective|
 |07|How should be display of clock(roman no's/whole no's)?|Whole no's|objective|
-|08|Do you need pendulum?|No|Constraint|
-|09|Do you want to display the date?|No|objective|
-|10|What should be the material of body?|Any thing which is light weight|objective|
+|08|Do you need pendulum?|No|Function|
+|09|Do you want to display the date?|No|Function|
+|10|What should be the weight of clock?|Any thing which is light weight|Constraint|
 |11| Should it be battery based or electric based?|Electricity based|objective|
 |12|Do the clock need to have a function such as temperature|No|Objective|
 |13|Your requirment to  construct the clock|Light weight and good looking|constraint|
-|14|semi-automatic or Automatic |Semi automatic|constraint|
-|15|12 hrs/24 hrs display|12 hrs|objective|
+|14|Semi-automatic or Automatic |Semi automatic|constraint|
+|15|12 hrs/24 hrs display|12 hrs|Constraint|
 
 
 1.1**OBJECTIVES**
