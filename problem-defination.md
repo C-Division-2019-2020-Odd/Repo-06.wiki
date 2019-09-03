@@ -44,7 +44,7 @@
 |--|--|
 |01|Size of the clock|
 |02|Cost of the clock|
-|03|shape of the clock|
+|03|Weight of the clock|
 
 1.2 The mechanical clock can be placed on wall.It is designed in such a way that it has alarm system in it and has analog display and it is affordable.
 
