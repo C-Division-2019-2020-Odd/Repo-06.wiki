@@ -33,8 +33,8 @@
 |--|--|
 |01|Wall clock|
 |02|Electricity|
-|03|Analog|
-|04|affordable|
+|03|Digital|
+|04|Shape|
 
 1.1 The Mechanical clock can be placed on wall.It is designed in such a way that it has alarm system in it and has analog display and it is affordable.
 
