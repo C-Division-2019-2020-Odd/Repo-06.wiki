@@ -31,8 +31,8 @@
 
 |SI.NO|Objectives|
 |--|--|
-|01|wall clock|
-|02|Alarm clock|
+|01|Wall clock|
+|02|Electricity|
 |03|Analog|
 |04|affordable|
 
