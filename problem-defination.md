@@ -4,14 +4,14 @@
 
 2.Designer:UMA,PRAJWAL,SHAKAINAH,MADAN
 
-3.Cliants:SANDEEP
+3.Clients:SANDEEP
 
 4.Users:All age groups
 
 |SL.NO|Questions|Answers|--|
 |--|--|--|--|
 |01|Where the clock should be placed(wall mounted /table)?|Wall mounted|objective|
-|02|Estimated cost?|3000 rs|constraint|
+|02|Estimated cost?| Around 3000 rupees |constraint|
 |03|What should be the shape of the clock(round/square)?|Round|objective|
 |04|What should be the size of clock?|1.5 ft * 1.5 ft * 8 inches|constraint|
 |05|Whether the clock should be analog or digital?|Digital|Objective|
@@ -22,8 +22,8 @@
 |10|What should be the weight of clock?|Any thing which is light weight|Constraint|
 |11| Should it be battery based or electric based?|Electricity based|objective|
 |12|Do the clock need to have a function such as temperature|No|Objective|
-|13|Your requirment to  construct the clock|Light weight and good looking|constraint|
-|14|Semi-automatic or Automatic |Semi automatic|constraint|
+|13|Your requirment to  construct the clock|Light weight and good looking|Objective|
+|14|Semi-automatic or Automatic |Semi automatic|Function|
 |15|12 hrs/24 hrs display|12 hrs|Constraint|
 
 
