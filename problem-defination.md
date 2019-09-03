@@ -36,7 +36,8 @@
 |03|Digital|
 |04|Shape|
 
-1.1 The Mechanical clock is in round shape, which works on electricity.It is placed on the wall.
+1.1 The clock is digital and it is wall mounted.The clock is square in shape and is designed in such a way that it works on electricity. 
+
 
 1.2 **CONSTRAINTS**
 
@@ -46,13 +47,15 @@
 |02|Cost of the clock|
 |03|Weight of the clock|
 
-1.2 The mechanical clock is in Square shape of length 1.5ft*1.5ft*8inch  which can be placed on wall.It is designed in such a way that it works on electricity and it is light weight.It shows digital display.It cost around 3000 rupees.
+1.2 The clock is Square in shape with length 1.5 ft * 1.5 ft * 8 inch  which can be wall mounted.It is designed in such a way that it works on electricity and it is light weight and good looking.It has digital display.It should not exceed up-to 3000 rupees.
 
 1.3 **FUNCTIONS**
 
 |SI.NO|Functions|
 |--|--|
 |01|Display time|
-|02|Semi-autometic|
+|02|Semi-automatic|
 |03|Set time|
+
+1.3 The clock is digital and wall mounted.The clock is square in shape and is designed in such a way that it works on electricity.The clock is square in shape with l.5 ft * 1.5 ft *8 inch which can be wall mounted.It is designed in such a way that it works on electricity and it is light weight and good looking.It has digital display.It should not exceed up-to 3000 rupees.It displays time in normal normal no's and the clock is semi-automatic in nature but time should set manually.
 
