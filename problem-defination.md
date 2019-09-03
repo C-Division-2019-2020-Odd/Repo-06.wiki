@@ -53,6 +53,6 @@
 |SI.NO|Functions|
 |--|--|
 |01|Showing time|
-|02|Semiautometic|
+|02|Semi-autometic|
 |03|Set time|
 
