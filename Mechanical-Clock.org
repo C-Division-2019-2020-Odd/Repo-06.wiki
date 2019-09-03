@@ -40,6 +40,10 @@ Since monks also had access to classic literature on astronomy, mathematics and 
 |Relies on pendulum swinging at ready pace|Quartz clock is digital and not analog|
 |It is analog device as were all machines and clocks before the digital age|Vibration creates an electrical current that controls the electronic display|
 
+*Importnce of Mechanical Clock*
+
+The most important part of the mechanical clock was the escapement,which controlled the wheel's rotation and transmitted power, and maintained the weight of the oscillator. Before the escapement was invented, Mechanical clocks were less accurate.
+
 
 *Notes and References*
 
