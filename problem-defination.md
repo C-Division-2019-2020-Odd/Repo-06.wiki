@@ -36,7 +36,7 @@
 |03|Digital|
 |04|Shape|
 
-1.1 The Mechanical clock can be placed on wall.It is designed in such a way that it has alarm system in it and has analog display and it is affordable.
+1.1 The Mechanical clock is in round shape, which works on electricity.It is placed on the wall.
 
 1.2 **CONSTRAINTS**
 
