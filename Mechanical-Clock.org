@@ -37,8 +37,8 @@ Since monks also had access to classic literature on astronomy, mathematics and 
 |PENDULUM CLOCK|QUARTZ CLOCK|
 |--|--|
 |It is mechanical device|Relies on repeating vibration of thin silver quartz|
-|Relies on pendulum swinging at ready pace|
-It is analog device as were all machines and clocks before the digital age.|
+|Relies on pendulum swinging at ready pace|Quartz clock is digital and not analog|
+|It is analog device as were all machines and clocks before the digital age|Vibration creates an electrical current that controls the electronic display|
 
 
 *Notes and References*
