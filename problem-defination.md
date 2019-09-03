@@ -52,7 +52,7 @@
 
 |SI.NO|Functions|
 |--|--|
-|01|Showing time|
+|01|Display time|
 |02|Semi-autometic|
 |03|Set time|
 
