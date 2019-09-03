@@ -15,7 +15,7 @@
 |03|What should be the shape of the clock(round/square)?|--|objective|
 |04|What should be the size of clock?|--|constraint|
 |05|Whether the clock should be analog or digital?|--|function|
-|06|Whether it should contain alarm or no?|function||
+|06|Whether it should contain alarm or no?|--|function|
 |07|How should be display of clock(roman no's/whole no's)?|--|objective|
 |08|Do you want pendulum?|--|objective|
 |09|Do you want to display the date?|--|objective|
