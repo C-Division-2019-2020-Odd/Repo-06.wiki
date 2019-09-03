@@ -46,7 +46,7 @@
 |02|Cost of the clock|
 |03|Weight of the clock|
 
-1.2 The mechanical clock is in round shape which can be placed on wall.It is designed in such a way that it has alarm system in it and has analog display and it is affordable.
+1.2 The mechanical clock is in round shape which can be placed on wall.It is designed in such a way that it works on electricity.It shows digital display.
 
 1.3 **FUNCTIONS**
 
