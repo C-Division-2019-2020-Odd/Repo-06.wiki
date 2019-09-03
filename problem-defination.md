@@ -4,14 +4,14 @@
 
 2.Designer:UMA,PRAJWAL,SHAKAINAH,MADAN
 
-3.Clients:SANDEEP
+3.Clients:Mr.SANDEEP
 
 4.Users:All age groups
 
 |SL.NO|Questions|Answers|--|
 |--|--|--|--|
 |01|Where the clock should be placed(wall mounted /table)?|Wall mounted|objective|
-|02|Estimated cost?|3000 rs|constraint|
+|02|Estimated cost?|3000 rupees|constraint|
 |03|What should be the shape of the clock(round/square)?|Round|objective|
 |04|What should be the size of clock?|1.5 ft * 1.5 ft * 8 inches|constraint|
 |05|Whether the clock should be analog or digital?|Digital|Objective|
