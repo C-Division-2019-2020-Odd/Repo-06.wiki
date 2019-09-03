@@ -46,7 +46,7 @@
 |02|Cost of the clock|
 |03|Weight of the clock|
 
-1.2 The mechanical clock is in Square of length 1.5ft*1.5ft*8inch shape which can be placed on wall.It is designed in such a way that it works on electricity and it is of light weight.It shows digital display.
+1.2 The mechanical clock is in Square shape of length 1.5ft*1.5ft*8inch  which can be placed on wall.It is designed in such a way that it works on electricity and it is of light weight.It shows digital display.It cost around 3000 rupees.
 
 1.3 **FUNCTIONS**
 
