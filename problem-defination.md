@@ -19,7 +19,7 @@
 |07|How should be display of clock(roman no's/whole no's)?|Whole no's|objective|
 |08|Do you need pendulum?|No|Function|
 |09|Do you want to display the date?|No|Function|
-|10|What should be the weight of the clock?|Any thing which is light weight|objective|
+|10|What should be the weight of the clock?|Any thing which is light weight|Constraint|
 |11| Should it be battery based or electric based?|Electricity based|objective|
 |12|Do the clock need to have a function such as temperature|No|Objective|
 |13|Your requirment to  construct the clock|Light weight and good looking|constraint|
