@@ -10,22 +10,21 @@
 
 |SL.NO|Questions|Answers|--|
 |--|--|--|--|
-|01|Where the clock should be placed(wall mounted /table)?|--|objective|
-|02|How much can it cost?|--|constraint|
-|03|What should be the shape of the clock(round/square)?|--|objective|
-|04|What should be the size of clock?|--|constraint|
-|05|Whether the clock should be analog or digital?|--|function|
-|06|Whether it should contain alarm or no?|--|function|
-|07|How should be display of clock(roman no's/whole no's)?|--|objective|
-|08|Do you want pendulum?|--|objective|
-|09|Do you want to display the date?|--|objective|
-|10|What should be the material of body(fibre/metal)?|--|objective|
-|11|should we prepre only machine /whole clock|--|function|
-|12| Should it be battery based or electric based?|--|objective|
-|13|Do the clock need to have a function such as temperature|--|function|
-|14|what are the materials required to  construct the clock|--|constraint|
-|15|semiautomatic or manual|--|objective|
-|16|12hrs/24hrs display|--|objective|
+|01|Where the clock should be placed(wall mounted /table)?|Wall mounted|objective|
+|02|Estimated cost?|3000 rs|constraint|
+|03|What should be the shape of the clock(round/square)?|Round|objective|
+|04|What should be the size of clock?|1.5 ft * 1.5 ft * 8 inches|constraint|
+|05|Whether the clock should be analog or digital?|Digital|Objective|
+|06|Do you need alarm in it?|No|objective|
+|07|How should be display of clock(roman no's/whole no's)?|Whole no's|objective|
+|08|Do you need pendulum?|No|Constraint|
+|09|Do you want to display the date?|No|objective|
+|10|What should be the material of body?|Any thing which is light weight|objective|
+|11| Should it be battery based or electric based?|Electricity based|objective|
+|12|Do the clock need to have a function such as temperature|No|Objective|
+|13|Your requirment to  construct the clock|Light weight and good looking|constraint|
+|14|semi-automatic or Automatic |Semi automatic|constraint|
+|15|12 hrs/24 hrs display|12 hrs|objective|
 
 
 1.1**OBJECTIVES**
