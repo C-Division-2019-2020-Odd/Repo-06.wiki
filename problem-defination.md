@@ -4,7 +4,7 @@
 
 2.Designer:UMA,PRAJWAL,SHAKAINAH,MADAN
 
-3.Cliants:SANDEEP
+3.Clients:SANDEEP
 
 4.Users:All age groups
 
