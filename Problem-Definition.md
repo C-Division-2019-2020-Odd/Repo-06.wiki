@@ -34,7 +34,7 @@
 |01|Wall clock|
 |02|Electricity|
 |03|Digital|
-|04|Shape|
+|04|Square Shape|
 |05|Arabic number clock|
 |06|Display|
 |07|Semi-automatic|
