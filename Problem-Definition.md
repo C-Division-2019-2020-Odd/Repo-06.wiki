@@ -75,7 +75,7 @@ Priority among various objectives is set through a technique called Pair-Wise Co
 |Wall Clock|00|01|01|01|03|
 |Electricity|00|00|01|01|02|
 |Digital|00|00|00|01|01|
-|Shape|00|00|00|00|00|
+|Square Shape|00|00|00|00|00|
 
 Rank the objectives in order of decreasing value of importance and the list is
 
@@ -85,7 +85,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 3.Digital
 
-4.Shape
+4.Square Shape
 
 
 
