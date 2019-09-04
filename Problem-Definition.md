@@ -51,7 +51,7 @@
 |03|Weight of the clock|
 
 
-1.2 The clock should be designed in such way that it should be in square shape and wall mounted and light in weight.The size of the clock should be 1.5 feet*1.5 feet*8 inches.The budget of the clock should not exceed 3000 rupees.It should have digital display of whole numbers.
+1.2 The clock should be designed in such way that it should be in square shape and wall mounted and light in weight.The size of the clock should be 1.5 feet*1.5 feet*8 inches.The budget of the clock should not exceed 3000 rupees.It should have digital display of arabic numbers.
 
 1.3 **FUNCTIONS**
 
