@@ -58,3 +58,16 @@
 
 1.3 The clock is digital and wall mounted.The clock is square in shape and is designed in such a way that it works on electricity.The clock is square in shape with l.5 ft * 1.5 ft *8 inch which can be wall mounted.It is designed in such a way that it works on electricity and it is light weight and good looking.It has digital display.It should not exceed up-to 3000 rupees.It displays time in normal normal no's and the clock is semi-automatic in nature but time should set manually.
 
+**PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
+
+Priority among various objectives is set through a technique called Pair-Wise Comparision Chart(PCC)
+
+|Objectives|Wall Clock|Elecricity|Digital|Shape|
+|--|--|--|--|--|
+|Wall Clock|
+|Electtricity|
+|Digital|
+|Shape|
+
+
+
