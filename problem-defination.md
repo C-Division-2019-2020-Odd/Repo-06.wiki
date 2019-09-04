@@ -69,5 +69,12 @@ Priority among various objectives is set through a technique called Pair-Wise Co
 |Digital|
 |Shape|
 
+Rank the objectives in order of decresing value of importance and the list is
+
+1.
+2.
+3.
+4.
+
 
 
