@@ -38,6 +38,10 @@
 
 1.1 The clock is digital and it is wall mounted.The clock is square in shape and is designed in such a way that it works on electricity. 
 
+*Priority the identified design objectives*
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC).
+
 
 1.2 **CONSTRAINTS**
 
