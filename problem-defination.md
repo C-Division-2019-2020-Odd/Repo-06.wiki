@@ -63,17 +63,20 @@
 Priority among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
 
 |Objectives|Wall Clock|Electricity|Digital|Shape|Total|
-|--|--|--|--|--|
-|Wall Clock|--|01|01|01|03|
-|Electricity|--|--|01|01|02|
-|Digital|--|--|--|01|01|
-|Shape|--|--|--|--|00|
+|--|--|--|--|--|--|
+|Wall Clock|00|01|01|01|03|
+|Electricity|00|00|01|01|02|
+|Digital|00|00|00|01|01|
+|Shape|00|00|00|00|00|
 
 Rank the objectives in order of decreasing value of importance and the list is
 
 1.Wall clock
+
 2.Electricity
+
 3.Digital
+
 4.Shape
 
 
