@@ -2,11 +2,11 @@
 
 1.Need statement:   Mechanical Clock
 
-2.Designers: Uma,Prajwal,Shakainah,Madan
+2.Designers     :   Uma,Prajwal,Shakainah,Madan
 
-3.Client:  Mr.Sandeep 
+3.Client        :   Mr.Sandeep 
 
-4.Users:  All age groups
+4.Users         :   All age groups
 
 |SL.NO|Questions|Answers|--|
 |--|--|--|--|
