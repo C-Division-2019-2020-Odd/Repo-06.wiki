@@ -2,9 +2,9 @@
 
 1.Need statement:   Mechanical Clock
 
-2.Designer: Uma,Prajwal,Shakainah,Madan
+2.Designers: Uma,Prajwal,Shakainah,Madan
 
-3.Clients:  Mr.Sandeep 
+3.Client:  Mr.Sandeep 
 
 4.Users:  All age groups
 
@@ -39,7 +39,7 @@
 |06|Display|
 
 
-1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12hours in whole numbers.
+1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12 hours in whole numbers.
 
 1.2 **CONSTRAINTS**
 
@@ -49,15 +49,17 @@
 |02|Cost of the clock|
 |03|Weight of the clock|
 
-1.2 The clock is Square in shape with length 1.5 ft * 1.5 ft * 8 inch  which can be wall mounted.It is designed in such a way that it works on electricity and it is light weight and good looking.It has digital display.It should not exceed up-to 3000 rupees.
+
+1.2 The clock should be designed in such way that it should be in square shape and wall mounted and light in weight.The size of the clock should be 1.5 feet*1.5 feet*8 inches.The budget of the clock should not exceed 3000 rupees.It should have digital display of whole numbers.
 
 1.3 **FUNCTIONS**
 
 |SI.NO|Functions|
 |--|--|
 |01|Display time|
-|02|Semi-automatic|
+|02|Lightning|
 |03|Set time|
+
 
 1.3 The clock is digital and wall mounted.The clock is square in shape and is designed in such a way that it works on electricity.The clock is square in shape with l.5 ft * 1.5 ft *8 inch which can be wall mounted.It is designed in such a way that it works on electricity and it is light weight and good looking.It has digital display.It should not exceed up-to 3000 rupees.It displays time in normal normal no's and the clock is semi-automatic in nature but time should set manually.
 
