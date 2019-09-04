@@ -10,21 +10,21 @@
 
 |SL.NO|Questions|Answers|--|
 |--|--|--|--|
-|01|Where the clock should be placed(wall mounted /table)?|Wall mounted|objective|
-|02|What should be the estimated cost of the mechanical clock?|3000 rupees|constraint|
-|03|What should be the shape of the clock(round/square)?|Square|objective|
-|04|What should be the size of clock?|1.5 ft * 1.5 ft * 8 inches|constraint|
+|01|Where the clock should be placed(wall mounted /table)?|Wall mounted|Objective|
+|02|What should be the estimated cost of the mechanical clock?|3000 rupees|Constraint|
+|03|What should be the shape of the clock(round/square)?|Square|Objective|
+|04|What should be the size of clock?|1.5 ft * 1.5 ft * 8 inches|Constraint|
 |05|Whether the clock should be analog or digital?|Digital|Objective|
-|06|Do you need alarm in it?|No|objective|
-|07|How should be display of clock(roman numbers/arabic numbers)?|arabic numbers|objective|
+|06|Do you need alarm in it?|No|Objective|
+|07|How should be display of clock(roman numbers/arabic numbers)?|arabic numbers|Objective|
 |08|Do you need pendulum?|No|Function|
 |09|Do you want to display the date?|No|Function|
 |10|What should be the weight of the clock?|Any thing which is light weight|Objective|
-|11| Should it be battery based or electricity based?|Electricity based|objective|
+|11| Should it be battery based or electricity based?|Electricity based|Objective|
 |12|Do the clock need to have a function such as temperature?|No|Objective|
 |13|Your requirment to  construct the clock|Light weight and good looking|Objective|
 |14|Semi-automatic or Automatic ?|Semi automatic|Objective|
-|15|Whether the clock should show 12 hrs/24 hrs display?|12 hrs|objective|
+|15|Whether the clock should show 12 hrs/24 hrs display?|12 hrs|Objective|
 
 
 1.1 **OBJECTIVES**
