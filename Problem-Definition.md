@@ -37,6 +37,7 @@
 |04|Shape|
 |05|Whole number clock|
 |06|Display|
+|07|Semi-automatic|
 
 
 1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12 hours in whole numbers.
@@ -61,7 +62,7 @@
 |03|Set time|
 
 
-1.3 The clock is digital and wall mounted.The clock is square in shape and is designed in such a way that it works on electricity.The clock is square in shape with l.5 ft * 1.5 ft *8 inch which can be wall mounted.It is designed in such a way that it works on electricity and it is light weight and good looking.It has digital display.It should not exceed up-to 3000 rupees.It displays time in normal normal no's and the clock is semi-automatic in nature but time should set manually.
+1.3
 
 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
 
