@@ -40,7 +40,7 @@
 |07|Semi-automatic|
 
 
-1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12 hours in whole numbers.It should be Semi-automatic in nature.
+1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12 hours in arabic numbers.It should be Semi-automatic in nature.
 
 1.2 **CONSTRAINTS**
 
@@ -61,7 +61,7 @@
 |02|Lightning|
 |03|Set time|
 
-1.3  The clock should be semi-automatic in nature,square in shape,wall mounted,electricity based,digital,and display of whole numbers.The size of the clock should be 1.5 feet*1.5 feet*8 inches,budget of clock should not exceed 3000 rupees,weight should be as less as possible.It should have good look, display time with lightnings.Setting of time will be manual.
+1.3  The clock should be semi-automatic in nature,square in shape,wall mounted,electricity based,digital,and display of arabic numbers.The size of the clock should be 1.5 feet*1.5 feet*8 inches,budget of clock should not exceed 3000 rupees,weight should be as less as possible.It should have good look, display time with lightnings.Setting of time will be manual.
 
 
 
