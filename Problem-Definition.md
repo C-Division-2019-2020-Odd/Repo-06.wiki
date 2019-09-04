@@ -36,8 +36,7 @@
 |03|Digital|
 |04|Square Shape|
 |05|Arabic number clock|
-|06|Display|
-|07|Semi-automatic|
+|06|Semi-automatic|
 
 
 1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12 hours in arabic numbers.It should be Semi-automatic in nature.
