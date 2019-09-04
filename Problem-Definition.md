@@ -42,6 +42,31 @@
 
 1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12 hours in arabic numbers.It should be Semi-automatic in nature.
 
+**PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
+
+Priority among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
+
+|Objectives|Wall Clock|Electricity|Digital|Shape|Total|
+|--|--|--|--|--|--|
+|Wall Clock|00|01|01|01|03|
+|Electricity|00|00|01|01|02|
+|Digital|00|00|00|01|01|
+|Square Shape|00|00|00|00|00|
+
+Rank the objectives in order of decreasing value of importance and the list is
+
+1.Wall clock
+
+2.Electricity
+
+3.Digital
+
+4.Square Shape
+
+
+
+
+
 1.2 **CONSTRAINTS**
 
 |SI.NO|Constraints|
@@ -63,29 +88,6 @@
 
 1.3  The clock should be semi-automatic in nature,square in shape,wall mounted,electricity based,digital,and display of arabic numbers.The size of the clock should be 1.5 feet*1.5 feet*8 inches,budget of clock should not exceed 3000 rupees,weight should be as less as possible.It should have good look, display time with lightnings.Setting of time will be manual.
 
-
-
-
-**PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
-
-Priority among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
-
-|Objectives|Wall Clock|Electricity|Digital|Shape|Total|
-|--|--|--|--|--|--|
-|Wall Clock|00|01|01|01|03|
-|Electricity|00|00|01|01|02|
-|Digital|00|00|00|01|01|
-|Square Shape|00|00|00|00|00|
-
-Rank the objectives in order of decreasing value of importance and the list is
-
-1.Wall clock
-
-2.Electricity
-
-3.Digital
-
-4.Square Shape
 
 
 
