@@ -61,6 +61,8 @@
 |02|Lightning|
 |03|Set time|
 
+The clock should be semi-automatic in nature,square in shape,wall mounted,electricity based,digital,and display of whole numbers.The size of the clock shouldbe 1.5 feet*1.5 feet*8 inches,budget of clock should not exceed 3000 rupees
+
 
 1.3
 
