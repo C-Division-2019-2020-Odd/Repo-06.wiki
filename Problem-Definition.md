@@ -70,7 +70,7 @@
 
 Priority among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
 
-|Objectives|Wall Clock|Electricity|Digital|Shape|Total|
+|Objectives|Wall Clock|Electricity|Digital|Shape|
 |--|--|--|--|--|--|
 |Wall Clock|00|01|01|01|03|
 |Electricity|00|00|01|01|02|
