@@ -40,7 +40,7 @@
 |07|Semi-automatic|
 
 
-1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12 hours in whole numbers.
+1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12 hours in whole numbers.It should be Semi-automatic in nature.
 
 1.2 **CONSTRAINTS**
 
