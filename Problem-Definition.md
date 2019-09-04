@@ -39,7 +39,7 @@
 |06|Display|
 
 
-1.1 The clock is digital and it is wall mounted.The clock is square in shape and is designed in such a way that it works on electricity. 
+1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12hours in whole numbers.
 
 1.2 **CONSTRAINTS**
 
