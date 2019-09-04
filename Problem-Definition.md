@@ -9,7 +9,7 @@
 4.Users         :   All age groups
 
 |SL.NO|Questions|Answers|--|
-|--|--|--|--|
+|--|--|--|Type|
 |01|Where the clock should be placed(wall mounted /table)?|Wall mounted|Objective|
 |02|What should be the estimated cost of the mechanical clock?|3000 rupees|Constraint|
 |03|What should be the shape of the clock(round/square)?|Square|Objective|
