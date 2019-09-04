@@ -60,21 +60,21 @@
 
 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
 
-Priority among various objectives is set through a technique called Pair-Wise Comparision Chart(PCC)
+Priority among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
 
-|Objectives|Wall Clock|Elecricity|Digital|Shape|
+|Objectives|Wall Clock|Electricity|Digital|Shape|Total|
 |--|--|--|--|--|
-|Wall Clock|
-|Electtricity|
-|Digital|
-|Shape|
+|Wall Clock|--|01|01|01|03|
+|Electricity|--|--|01|01|02|
+|Digital|--|--|--|01|01|
+|Shape|--|--|--|--|00|
 
-Rank the objectives in order of decresing value of importance and the list is
+Rank the objectives in order of decreasing value of importance and the list is
 
-1.
-2.
-3.
-4.
+1.Wall clock
+2.Electricity
+3.Digital
+4.Shape
 
 
 
