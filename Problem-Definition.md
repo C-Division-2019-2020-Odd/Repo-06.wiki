@@ -60,9 +60,9 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 3.Electricity
 
-4.Arabic number
+4.Semi-automatic
 
-5.Semi-automatic
+5.Arabic number
 
 
 
