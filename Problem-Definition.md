@@ -56,9 +56,9 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 1.Wall clock
 
-2.Electricity
+2.Digital
 
-3.Digital
+3.Electricity
 
 4.Arabic number
 
