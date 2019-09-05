@@ -34,9 +34,8 @@
 |01|Wall clock|
 |02|Electricity|
 |03|Digital|
-|04|Square Shape|
-|05|Arabic number clock|
-|06|Semi-automatic|
+|04|Arabic number clock|
+|05|Semi-automatic|
 
 
 1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,square in shape,it should have digital display of 12 hours in arabic numbers.It should be Semi-automatic in nature.
@@ -73,6 +72,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 |01|Size of the clock|
 |02|Cost of the clock|
 |03|Weight of the clock|
+|04|Square shape|
 
 
 1.2 The clock should be designed in such way that it should be in square shape and wall mounted and light in weight.The size of the clock should be 1.5 feet*1.5 feet*8 inches.The budget of the clock should not exceed 3000 rupees.It should have digital display of arabic numbers.
