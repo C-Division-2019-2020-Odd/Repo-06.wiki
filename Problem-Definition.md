@@ -16,7 +16,7 @@
 |04|What should be the size of clock?|1.5 ft * 1.5 ft * 8 inches|Constraint|
 |05|Whether the clock should be analog or digital?|Digital|Objective|
 |06|Do you need alarm in it?|No|Objective|
-|07|How should be display of clock(roman numbers/arabic numbers)?|arabic numbers|Objective|
+|07|How should be display of clock(roman numbers/arabic numbers)?|Arabic numbers|Objective|
 |08|Do you need pendulum?|No|Function|
 |09|Do you want to display the date?|No|Function|
 |10|What should be the weight of the clock?|Any thing which is light weight|Objective|
