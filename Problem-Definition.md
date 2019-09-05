@@ -12,7 +12,7 @@
 |--|--|--|--|
 |01|Where the clock should be placed(wall mounted /table)?|Wall mounted|Objective|
 |02|What should be the estimated cost of the mechanical clock?|3000 rupees|Constraint|
-|03|What should be the shape of the clock(round/square)?|Square|Objective|
+|03|What should be the shape of the clock(round/square)?|Square|Constraint|
 |04|What should be the size of clock?|1.5 ft * 1.5 ft * 8 inches|Constraint|
 |05|Whether the clock should be analog or digital?|Digital|Objective|
 |06|Do you need alarm in it?|No|Objective|
