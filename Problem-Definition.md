@@ -48,7 +48,7 @@ Priority among various objectives is set through a technique called Pair-Wise Co
 |--|--|--|--|--|--|--|
 |Wall Clock|X|01|01|01|01|--|
 |Electricity|X|X|01|01|X|--|
-|Digital|X|X|X|01|01|--|
+|Digital|X|01|X|01|01|--|
 |Arabic number|X|X|X|X|X|--|
 |Semi-automatic|X|X|X|01|0|--|
 
