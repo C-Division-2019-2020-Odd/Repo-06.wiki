@@ -74,7 +74,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 |04|Square shape|
 
 
-1.2 The clock should be designed in such way that it should be in square shape and wall mounted and light in weight.The size of the clock should be 1.5 feet*1.5 feet*8 inches.The budget of the clock should not exceed 3000 rupees.It should have digital display of arabic numbers.
+1.2 The clock should be designed in such way that it should be in square shape and wall mounted and light in weight.The size of the clock should be 1.5 feetx1.5 feetx8 inches.The budget of the clock should not exceed 3000 rupees.It should have digital display of arabic numbers.
 
 1.3 **FUNCTIONS**
 
@@ -84,7 +84,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 |02|Lightning|
 |03|Set time|
 
-1.3  The clock should be semi-automatic in nature,square in shape,wall mounted,electricity based,digital,and display of arabic numbers.The size of the clock should be 1.5 feet*1.5 feet*8 inches,budget of clock should not exceed 3000 rupees,weight should be as less as possible.It should have good look, display time with lightnings.Setting of time will be manual.
+1.3  The clock should be semi-automatic in nature,square in shape,wall mounted,electricity based,digital,and display of arabic numbers.The size of the clock should be 1.5 feetx1.5 feetx8 inches,budget of clock should not exceed 3000 rupees,weight should be as less as possible.It should have good look, display time with lightnings.Setting of time will be manual.
 
 
 
