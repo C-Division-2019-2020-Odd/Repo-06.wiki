@@ -15,16 +15,12 @@
 |03|What should be the shape of the clock(round/square)?|Square|Constraint|
 |04|What should be the size of clock?|1.5 ft * 1.5 ft * 8 inches|Constraint|
 |05|Whether the clock should be analog or digital?|Digital|Objective|
-|06|Do you need alarm in it?|No|Objective|
-|07|How should be display of clock(roman numbers/arabic numbers)?|Arabic numbers|Objective|
-|08|Do you need pendulum?|No|Function|
-|09|Do you want to display the date?|No|Function|
-|10|What should be the weight of the clock?|Any thing which is light weight|Objective|
-|11| Should it be battery based or electricity based?|Electricity based|Objective|
-|12|Do the clock need to have a function such as temperature?|No|Objective|
-|13|Your requirment to  construct the clock|Light weight and good looking|Objective|
-|14|Semi-automatic or Automatic ?|Semi automatic|Objective|
-|15|Whether the clock should show 12 hrs/24 hrs display?|12 hrs|Objective|
+|06|How should be display of clock(roman numbers/arabic numbers)?|Arabic numbers|Objective|
+|07|What should be the weight of the clock?|Any thing which is light weight|Objective|
+|08| Should it be battery based or electricity based?|Electricity based|Objective|
+|09|Your requirment to  construct the clock|Light weight and good looking|Objective|
+|10|Semi-automatic or Automatic ?|Semi automatic|Objective|
+|11|Whether the clock should show 12 hrs/24 hrs display?|12 hrs|Objective|
 
 
 1.1 **OBJECTIVES**
