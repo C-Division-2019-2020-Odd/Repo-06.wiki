@@ -42,11 +42,11 @@ Priority among various objectives is set through a technique called Pair-Wise Co
 
 |Objectives|Wall Clock|Electricity|Digital|Arabic number|Semi-automatic|Total|
 |--|--|--|--|--|--|--|
-|Wall Clock|X|X|01|01|01|03|
+|Wall Clock|X|00|01|01|01|03|
 |Electricity|01|X|01|01|01|04|
-|Digital|X|X|X|01|X|01|
-|Arabic number|X|X|X|X|X|00|
-|Semi-automatic|X|X|01|01|X|02|
+|Digital|00|00|X|01|00|01|
+|Arabic number|00|00|00|X|00|00|
+|Semi-automatic|00|00|01|01|X|02|
 
 Rank the objectives in order of decreasing value of importance and the list is
 
