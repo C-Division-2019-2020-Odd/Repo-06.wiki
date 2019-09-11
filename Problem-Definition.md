@@ -23,7 +23,7 @@
 |11|Whether the clock should show 12 hrs/24 hrs display?|12 hrs|Objective|
 
 
-1.1 **OBJECTIVES**
+**1.1** **OBJECTIVES**
 
 |SI.NO|Objectives|
 |--|--|
@@ -34,7 +34,9 @@
 |05|Semi-automatic|
 
 
-1.1 The clock should be designed in such way that it should  be wall mounted,work on electricity,it should have digital display of 12 hours in arabic numbers.It should be Semi-automatic in nature.
+**Problem definition version 1.1 :**
+
+ The clock should be designed in such way that it should  be wall mounted,work on electricity,it should have digital display of 12 hours in arabic numbers.It should be Semi-automatic in nature.
 
 **PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES**
 
@@ -64,7 +66,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 
 
-1.2 **CONSTRAINTS**
+**1.2** **CONSTRAINTS**
 
 |SI.NO|Constraints|
 |--|--|
@@ -74,9 +76,12 @@ Rank the objectives in order of decreasing value of importance and the list is
 |04|Square shape|
 
 
-1.2 The clock should be designed in such way that it should be in square shape and wall mounted and light in weight.The size of the clock should be 1.5 feetx1.5 feetx8 inches.The budget of the clock should not exceed 3000 rupees.It should have digital display of arabic numbers.
 
-1.3 **FUNCTIONS**
+**Problem definition version 1.2 :**
+
+ The clock should be designed in such way that it should be in square shape and wall mounted and light in weight.The size of the clock should be 1.5 feetx1.5 feetx8 inches.The budget of the clock should not exceed 3000 rupees.It should have digital display of arabic numbers.
+
+**1.3** **FUNCTIONS**
 
 |SI.NO|Functions|
 |--|--|
@@ -84,7 +89,10 @@ Rank the objectives in order of decreasing value of importance and the list is
 |02|Light|
 |03|Setting of time|
 
-1.3  The clock should be semi-automatic in nature,square in shape,wall mounted,electricity based,digital,and display of arabic numbers.The size of the clock should be 1.5 feetx1.5 feetx8 inches,budget of clock should not exceed 3000 rupees,weight should be as less as possible.It should have good look, display time with lightnings.Setting of time will be manual.
+
+**Problem definition version 1.3 :**
+
+  The clock should be semi-automatic in nature,square in shape,wall mounted,electricity based,digital,and display of arabic numbers.The size of the clock should be 1.5 feetx1.5 feetx8 inches,budget of clock should not exceed 3000 rupees,weight should be as less as possible.It should have good look, display time with lightnings.Setting of time will be manual.
 
 
 
