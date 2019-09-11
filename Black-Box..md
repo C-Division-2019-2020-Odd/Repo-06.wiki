@@ -48,6 +48,7 @@ Display of time
 3.Display of seconds
 
 Energy
+
 1.Input of electric energy
 
 2.Receiving electric energy
