@@ -42,11 +42,14 @@
 Display of time
 
 1.Display of minute
+
 2.Display of hour
+
 3.Display of seconds
 
 Energy
 1.Input of electric energy
+
 2.Receiving electric energy
 `
 
