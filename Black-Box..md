@@ -23,12 +23,12 @@
 
 4.Minute representation
 
-5.seconds representation
+5.Seconds representation
 
-6.Displaying by LED
+6.Display by LED light
 
-7.Fixing on nail
+7.Fixing the clock on wall by using nail
 
-8.Back of the clock should be removable for repairing
+8.Back panel of the clock should be removable for repairing purposes
 
 
