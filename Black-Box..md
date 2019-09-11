@@ -22,3 +22,13 @@
 3.Hour representation
 
 4.Minute representation
+
+5.seconds representation
+
+6.Displaying by LED
+
+7.Fixing on nail
+
+8.Back of the clock should be removable for repairing
+
+
