@@ -15,22 +15,41 @@
 |1.|Light (Energy)|
 |2.|Display of time (Data)|
 
-**FUNCTIONAL DECOMPOSITION**
+**FUNCTIONAL DECOMPOSITION OF MECHANICAL CLOCK**
 
 1.Wall mounted clock
 
 2.Display of time
 
-3.Hour representation
+3.Display of hours
 
-4.Minute representation
+4.Display of minutes
 
-5.Seconds representation
+5.Display of seconds
 
 6.Display by LED light
 
 7.Fixing the clock on wall by using nail
 
 8.Back panel of the clock should be removable for repairing purposes
+
+9.Input of electrical energy
+
+10.Receiving electrical energy
+
+**FUNCTIONAL TREE**
+
+Display of time
+
+1.Display of minute
+2.Display of hour
+3.Display of seconds
+
+Energy
+1.Input of electric energy
+2.Receiving electric energy
+`
+
+
 
 
