@@ -12,3 +12,13 @@
 |--|--|
 |1.|Light (Energy)|
 |2.|Display of time (Data)|
+
+**FUNCTIONAL DECOMPOSITION**
+
+1.Wall mounted clock
+
+2.Display of time
+
+3.Hour representation
+
+4.Minute representation
