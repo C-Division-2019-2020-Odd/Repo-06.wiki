@@ -50,7 +50,8 @@ Priority among various objectives is set through a technique called Pair-Wise Co
 |Arabic number|00|00|00|X|00|00|
 |Semi-automatic|00|00|01|01|X|02|
 
-Rank the objectives in order of decreasing value of importance and the list is
+**Rank the objectives in order of decreasing value of importance
+ :**
 
 1.Electricity
 
