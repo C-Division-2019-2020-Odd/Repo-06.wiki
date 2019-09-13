@@ -39,6 +39,8 @@
 
 11.hanging the clock by using thread
 
+12.Rotation of DC Motor
+
 
 
 **FUNCTIONAL TREE**
