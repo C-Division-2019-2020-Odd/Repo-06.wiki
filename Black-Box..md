@@ -45,7 +45,7 @@
 
 **FUNCTIONAL TREE**
 
-* **Display of time**
+* **Indication of time**
 
 1.Display of minute
 
@@ -66,6 +66,12 @@
 2.Fixing on the wall by using nails
 
 3.Hanging by using thread
+
+* **Mechanism**
+
+1.Rotation of gears
+
+2.Rotation of DC Motor
 `
 
 
