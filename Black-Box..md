@@ -59,7 +59,7 @@
 
 2.Receiving electric energy
 
-* **fixing the clock**
+* ** Methods of fixing the clock**
 
 1.placing on the wall
 
