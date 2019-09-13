@@ -19,27 +19,25 @@
 
 1.Wall mounted clock
 
-2.Display of time
+2..Display of hours
 
-3.Display of hours
+3.Display of minutes
 
-4.Display of minutes
+4.Display of seconds
 
-5.Display of seconds
+5.Display by LED light
 
-6.Display by LED light
+6.Fixing the clock on wall by using nail
 
-7.Fixing the clock on wall by using nail
+7.Back panel of the clock should be removable for repairing purposes
 
-8.Back panel of the clock should be removable for repairing purposes
+8.Input of electrical energy
 
-9.Input of electrical energy
+9.Receiving electrical energy
 
-10.Receiving electrical energy
+10.rotation of gears
 
-11.rotation of gears
-
-12.hanging the clock by using thread
+11.hanging the clock by using thread
 
 
 
@@ -59,13 +57,13 @@
 
 2.Receiving electric energy
 
-* ** Methods of fixing the clock**
+**Methods of fixing the clock**
 
-1.lacing on the wall
+1.Placing on the wall
 
-2.fixing on the wall by using nails
+2.Fixing on the wall by using nails
 
-3.hanging by using thread
+3.Hanging by using thread
 `
 
 
