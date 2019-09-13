@@ -37,9 +37,15 @@
 
 10.Receiving electrical energy
 
+11.rotation of gears
+
+12.hanging the clock by using thread
+
+
+
 **FUNCTIONAL TREE**
 
-Display of time
+* **Display of time**
 
 1.Display of minute
 
@@ -47,11 +53,19 @@ Display of time
 
 3.Display of seconds
 
-Energy
+* **Energy**
 
 1.Input of electric energy
 
 2.Receiving electric energy
+
+* **fixing the clock**
+
+1.placing on the wall
+
+2.fixing on the wall by using nails
+
+3.hanging by using thread
 `
 
 
