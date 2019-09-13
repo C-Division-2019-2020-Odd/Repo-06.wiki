@@ -61,7 +61,7 @@
 
 * ** Methods of fixing the clock**
 
-1.placing on the wall
+1.lacing on the wall
 
 2.fixing on the wall by using nails
 
