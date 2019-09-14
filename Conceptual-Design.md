@@ -34,3 +34,10 @@ Below are the identified and prioritised objectives
 
 
 Best concept selected is      .
+
+**Justifications**
+
+|Desingn Idea No.|Objectives|Score given| Justification|
+|--|--|--|--|
+|01|Safety|--|--|
+   |--|--|--|
