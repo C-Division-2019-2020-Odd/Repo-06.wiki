@@ -98,3 +98,7 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG_20190915_125038.jpg)
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG-20190914-WA0022.jpg)
+1) Works on electric energy
+2) Wall mounted
+3) Time is shown by the rotation of 
+   cubes
