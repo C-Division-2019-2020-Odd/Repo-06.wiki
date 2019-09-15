@@ -72,9 +72,6 @@
 1.Rotation of gears
 
 2.Rotation of DC Motor
-
-
-![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/glass%20box%203.png)
 `
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/GLASS%20BOX%202.png)
@@ -86,10 +83,12 @@
 
 |Functions|Mean 1|Mean 2|Mean 3|
 |--|--|--|--|
-|Indication of time|Display hour|Display minute|Display seconds|
+|Indication of time|LED'S|Beep sound|Voice|----|
 |Energy|Electrical energy|Battery|--|
-|Fixing clock|With nail|With thread|With nail and thread|
-|Mechanism|Rotation of gears|Rotation of DC motors|--|
+|Fixing clock|With nail|With thread|With magnet|
+|Mechanism|Rotation of gears|Rotation of DC motors|Rotation by steeper motor|
+|Minute representation|Needle|LED'S|Numericals|
+|Clock shape|Round|Square|Rectangle
 
 
 **Designed Ideas**
@@ -101,7 +100,3 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG_20190915_125038.jpg)
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG-20190914-WA0022.jpg)
-1) Works on electric energy
-2) Wall mounted
-3) Time is shown by the rotation of 
-   cubes
