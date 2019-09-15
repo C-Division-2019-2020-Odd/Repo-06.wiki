@@ -77,6 +77,10 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/GLASS%20BOX%202.png)
 
 
+![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/FUNCTIONAL%20TREE.png)
+
+
+
 **Morphological Chart**
 
 
