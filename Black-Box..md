@@ -85,14 +85,14 @@
 
 
 
-|Functions|Mean 1|Mean 2|Mean 3|
-|--|--|--|--|
-|Indication of time|LED'S|Beep sound|Voice|----|
-|Energy|Electrical energy|Battery|--|
-|Fixing clock|With nail|With thread|With magnet|
-|Mechanism|Rotation of gears|Rotation of DC motors|Rotation by steeper motor|
-|Minute representation|LED'S|Needle|Numericals|
-|Clock shape|Round|Square|Rectangle
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|--|--|--|--|--|
+|Indication of time|LED'S|Beep sound|Voice|----|----|
+|Energy|Electrical energy|Battery|----|----|
+|Fixing clock|With nail|With thread|With magnet|With screws|
+|Mechanism|Rotation of gears|Rotation of DC motors|Rotation by steeper motor|Movement of cubes|
+|Minute representation|LED'S|Needle|Numericals|----|
+|Clock shape|Square|round|Rectangle|Rhombus|
 
 
 **Designed Ideas**
