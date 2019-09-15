@@ -15,6 +15,7 @@
 |1.|Light (Energy)|
 |2.|Display of time (Data)|
 
+
 **FUNCTIONAL DECOMPOSITION OF MECHANICAL CLOCK**
 
 1.Wall mounted clock
@@ -98,9 +99,6 @@
 **Designed Ideas**
 
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG_20190915_100717058~2.jpg)
 
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG_20190915_125038.jpg)
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG-20190914-WA0022.jpg)
