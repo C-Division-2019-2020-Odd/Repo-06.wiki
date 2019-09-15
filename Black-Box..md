@@ -87,7 +87,7 @@
 |Energy|Electrical energy|Battery|--|
 |Fixing clock|With nail|With thread|With magnet|
 |Mechanism|Rotation of gears|Rotation of DC motors|Rotation by steeper motor|
-|Minute representation|Needle|LED'S|Numericals|
+|Minute representation|LED'S|Needle|Numericals|
 |Clock shape|Round|Square|Rectangle
 
 
