@@ -96,3 +96,5 @@
 
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG_20190915_125038.jpg)
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG-20190914-WA0022.jpg)
