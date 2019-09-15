@@ -77,6 +77,18 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/GLASS%20BOX%202.png)
 
 
+**Morphological Chart**
+
+
+
+|Functions|Mean 1|Mean 2|Mean 3|
+|--|--|--|--|
+|Indication of time|Display hour|Display minute|Display seconds|
+|Energy|Electrical energy|Battery|--|
+|Fixing clock|With nail|With thread|With nail and thread|
+|Mechanism|Rotation of gears|Rotation of DC motors|--|
+
+
 
 
 
