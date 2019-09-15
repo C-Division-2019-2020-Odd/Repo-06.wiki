@@ -95,10 +95,16 @@
 |Minute representation|LED'S|Needle|Numericals|----|
 |Clock shape|Square|round|Rectangle|Rhombus|
 
+**USER ACTION AND MECHANICAL BEHAVIOUR**
 
-**Designed Ideas**
-
-
+|Sl.No|User action|Sl.No|Mechanical behaviour|
+|--|--|--|--|
+|1.|Hanging of clock|--|--|
+|2.|setting time|--|--|
+|--|--|3.|showing hours|
+|--|--|4.|Showing minutes|
+|--|--|5.|Showing seconds|
+|--|--|6.|turn on and off of LED'S|
 
 
 
