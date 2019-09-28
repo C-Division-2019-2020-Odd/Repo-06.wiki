@@ -2,11 +2,11 @@
 
 Below are the identified and prioritised objectives
 
-1.
-2.
-3.
-4.
-5.
+1.Safety
+2.Easy to use
+3.Use of standard parts
+4.cost
+5.Wall mounted
 
 
 *Assign Weightage for the stated  Objectives*
