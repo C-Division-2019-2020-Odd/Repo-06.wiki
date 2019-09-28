@@ -25,6 +25,7 @@
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG_20190928_102316541~2.jpg)
 
+![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG_20190928_114154310~2.jpg)
 
 
 -It is Digimech clock.
