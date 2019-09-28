@@ -28,12 +28,12 @@ Below are the identified and prioritised objectives
 
 |Objectives|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |--|--|--|--|--|
-|Safety|--|--|--|--|
-|Ease of use|--|--|--|--|
-|Portability|--|--|--|--|
-|Use of standard parts|--|--|--|--|
-|Cost|--|--|--|--|
-|+Score|--|--|--|--|
+|Safety|--|--|Datum|--|
+|Ease of use|--|--|Datum|--|
+|Portability|--|--|Datum|--|
+|Use of standard parts|--|--|Datum|--|
+|Cost|--|--|Datum|--|
+|+Score|--|--|Datum|--|
 |-Score|--|--|--|--|
 |Total|--|--|--|--|
 
