@@ -18,11 +18,11 @@ Below are the identified and prioritised objectives
 
 |Objectives|Weightage|
 |--|--|
-|Safety|--|
-|Ease of use|--|
-|Portability|--|
-|Use of Standard parts|--|
-|Cost|--|
+|Safety|09|
+|Ease of use|07|
+|Use of Standard parts|05|
+|Cost|03|
+|Portability|01|
 
 **PUGH CHART**
 
