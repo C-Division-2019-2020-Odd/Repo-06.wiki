@@ -17,11 +17,11 @@
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/IMG_20190916_100820395~2.jpg)
 
--It works on electricity.
+- It works on electricity.
 
 - Hour and minutes is display is done with help of motors.
 
--It is portable and wall mounted.
+- It is portable and wall mounted.
 
 
 
