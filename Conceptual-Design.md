@@ -33,9 +33,9 @@ Below are the identified and prioritised objectives
 |Portability|--|-|Datum|+|
 |Use of standard parts|+|-|Datum|++|
 |Cost|- -|-|Datum|++|
-|+Score|--|--|--|--|
-|-Score|--|--|--|--|
-|Total|--|--|--|--|
+|+Score|7|23|--|17|
+|-Score|-29|-9|--|-25|
+|Total|-22|14|--|-8|
 
 
 Best concept selected is Design idea 3.
