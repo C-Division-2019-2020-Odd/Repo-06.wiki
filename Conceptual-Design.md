@@ -42,5 +42,14 @@ Best concept selected is Design idea 2.
 
 **Justifications**
 
+|Design Idea No|Objective|Score given|Justification|
+|--|--|--|--|
+|01|Safety|--|--|
+   |Ease of use|--|--|
+   |Portability|--|--|
+   |Use of standard parts|--|--|
+   |Cost|--|--|
+
+
 
    
