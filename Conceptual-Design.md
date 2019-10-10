@@ -65,7 +65,7 @@ Best concept selected is Design idea 2.
 |--|Use of standard parts|--|--|
 |--|Cost|--|--|
 
-**Clustering of Sub-functions**
+
 
 
 
