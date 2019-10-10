@@ -38,7 +38,7 @@ Below are the identified and prioritised objectives
 |Total|-22|14|--|-8|
 
 
-Best concept selected is Design idea 3.
+Best concept selected is Design idea 2.
 
 **Justifications**
 
