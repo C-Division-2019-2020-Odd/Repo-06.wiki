@@ -47,7 +47,7 @@ Best concept selected is Design idea 2.
 |01|Safety|04|safety to use|
 |--|Ease of use|06|easy to use|
 |--|Portability||06|portable|
-|--|Use of standard parts|08|--|
+|--|Use of standard parts|08||--|
 |--|Cost|09|3000-3500|
 |02|Safety|07|safety to use|
 |--|Ease of use|05|easy|
