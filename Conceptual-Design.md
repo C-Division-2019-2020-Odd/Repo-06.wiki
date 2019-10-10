@@ -44,26 +44,26 @@ Best concept selected is Design idea 2.
 
 |Design Idea No|Objective|Score given|Justification|
 |--|--|--|--|
-|01|Safety|--|--|
-|--|Ease of use|--|--|
-|--|Portability|--|--|--|
-|--|Use of standard parts|--|--|
-|--|Cost|--|--|
-|02|Safety|--|--|
-|--|Ease of use|--|--|
-|--|Portability|--|--|
-|--|Use of standard parts|--|--|
-|--|Cost|--|--|
-|03|Safety|--|--|
+|01|Safety|04|safety to use|
+|--|Ease of use|06|easy to use|
+|--|Portability||06|portable|
+|--|Use of standard parts|08|--|
+|--|Cost|09|3000-3500|
+|02|Safety|07|safety to use|
+|--|Ease of use|05|easy|
+|--|Portability|08|wall mounted as well as table mounted|
+|--|Use of standard parts|09|flips, Motors, Gears|
+|--|Cost|06|4000|
+|03|Safety|08|--|
 |--|Ease of use|--|--|
 |--|Portability|--|--|
 |--|Use of Standard parts|--|--|
 |--|Cost|--|--|
-|04|Safety|--|--|
-|--|Ease of use|--|--|
-|--|Portability|--|--|
-|--|Use of standard parts|--|--|
-|--|Cost|--|--|
+|04|Safety|06|not much as the previous ones|
+|--|Ease of use|07|easy|
+|--|Portability|03|not portable only wall mounted|
+|--|Use of standard parts|07|Motors, gears, sliding bars|
+|--|Cost|06|3500-4500|
 
 
 
