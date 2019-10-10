@@ -49,6 +49,22 @@ Best concept selected is Design idea 2.
 |--|Portability|--|--|--|
 |--|Use of standard parts|--|--|
 |--|Cost|--|--|
+|02|Safety|--|--|
+|--|Ease of use|--|--|
+|--|Portability|--|--|
+|--|Use of standard parts|--|--|
+|--|Cost|--|--|
+|03|Safety|--|--|
+|--|Ease of use|--|--|
+|--|Portability|--|--|
+|--|Use of Standard parts|--|--|
+|--|Cost|--|--|
+|04|Safety|--|--|
+|--|Ease of use|--|--|
+|--|Portability|--|--|
+|--|Use of standard parts|--|--|
+|--|Cost|--|--|
+
 
 
 
