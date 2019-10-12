@@ -55,11 +55,11 @@ Best concept selected is Design idea 2.
 |--|Portability|08|wall mounted as well as table mounted|
 |--|Use of standard parts|09|flips, Motors, Gears|
 |--|Cost|06|4000|
-|03|Safety|08|--|
-|--|Ease of use|--|--|
-|--|Portability|--|--|
-|--|Use of Standard parts|--|--|
-|--|Cost|--|--|
+|03|Safety|08|Outer body is made of insulating material|
+|--|Ease of use|06|Light Weight|
+|--|Portability|02|Can be carried|
+|--|Use of Standard parts|05|Plastic materials,Small motors,Acrylic sheet |
+|--|Cost|04|2000-3000|
 |04|Safety|06|not much as the previous ones|
 |--|Ease of use|07|easy|
 |--|Portability|03|not portable only wall mounted|
