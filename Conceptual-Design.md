@@ -65,9 +65,63 @@ Best concept selected is Design idea 2.
 |--|Use of standard parts|07|Motors, gears, sliding bars|
 |--|Cost|06|3500-4500|
 
+IDENTIFIED LIST OF SUBSYSTEMS
 
+**Input Unit**
 
+1.Command from arduino
 
+2.Electric Energy
+
+3.Setting Time
+
+**Energy Unit**
+
+1.Receiving Electric Energy
+
+2.Energy Conversion
+
+**Output unit**
+
+1.Display of Hour
+
+2.Display of Minute
+
+3.Display of Seconds
+
+****SUBSYSTEM INTERACTION TABLE****
+
+1.**INPUT UNIT-->ENERGY UNIT**
+
+|--|ENERGY UNIT|
+|--|--|
+|MATERIAL|00|
+|DATA|01|
+|ENERGY|01|
+|SPATIAL ARRANGEMENT|01|
+
+DETAILS
+
+1.Input Unit-->Energy Unit(data):There is a transfer of data from input unit i.e setting the time .
+
+2.Input Unit-->Energy Unit(energy):There is a transfer of electric energy from input unit to energy unit.
+
+3.Spatial Arrangement of all the materials are necessary for the clock to display time
+
+2.**INPUT UNIT -->OUTPUT UNIT**
+
+|--|OUTPUT UNIT|
+|--|--|
+|MATERIAL|00|
+|DATA|01|
+|ENERGY|01|
+|SPATIAL ARRANGEMENT|00|
+
+DETAILS
+
+1.Input unit-->Output unit(data):There is a display of data in the output unit i.e displaying the time.
+
+2.Input unit-->Output unit(energy):There is a display of time using light energy.
 
 
 
