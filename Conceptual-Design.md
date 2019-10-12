@@ -2,11 +2,12 @@
 
 Below are the identified and prioritised objectives
 
-1.Safety
 
-2.Easy to use
+1.Easy to use
 
-3.Use of standard parts
+2.Use of standard parts
+
+3.Safety
 
 4.cost
 
