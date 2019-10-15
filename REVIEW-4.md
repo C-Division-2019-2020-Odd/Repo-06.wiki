@@ -1,0 +1,11 @@
+****BILL OF MATERIAL****
+
+|Sl.no|Materials required|quqntity of the material|
+|--|--|--|
+|1|DC MOTOR|03|
+|2|ARDUINO BOARD|01|
+|3|2 CHANNEL RELAY|03|
+|4|ACRYLIC SHEET|--|
+|5|WIRES|--|
+|6|ADAPTOR|01|
+|7|NYLON PIPE|--|
