@@ -1,6 +1,6 @@
 ****BILL OF MATERIAL****
 
-|Sl.no|Materials required|quqntity of the material|
+|Sl.no|Materials required|Quantity of the material|
 |--|--|--|
 |1|DC MOTOR|03|
 |2|ARDUINO BOARD|01|
