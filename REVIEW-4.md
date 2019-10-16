@@ -9,3 +9,8 @@
 |5|WIRES|--|
 |6|ADAPTOR|01|
 |7|NYLON PIPE|--|
+|8|nuts|--|
+|9|screws|--|
+|10|glue
+|11|plug|01|
+|12|plastic wheels|03|
