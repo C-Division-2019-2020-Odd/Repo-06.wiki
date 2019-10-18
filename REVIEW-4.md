@@ -14,3 +14,7 @@
 |10|glue
 |11|plug|01|
 |12|plastic wheels|03|
+|13|L clamps|04|
+|14|double sided tape
+|15|spray paint
+
