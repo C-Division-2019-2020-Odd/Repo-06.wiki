@@ -10,7 +10,7 @@ d.Image:
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/Screenshot%20(2).png)
 
-d. Program:#include<Stepper.h>
+e. Program:#include<Stepper.h>
 const float stepper_rev = 32;
 const float gear_ratio = 64;
 const float step_rev = stepper_rev * gear_ratio;
@@ -25,7 +25,7 @@ void setup()
     myStepper3.setSpeed(100);
 }
 
-e. Image:
+
 
 **SPRINT 1 testing phase**
 
