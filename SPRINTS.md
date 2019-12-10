@@ -27,10 +27,23 @@ void setup()
 
 
 
-**SPRINT 1 testing phase**
 
-a. Functionality test report:
+**SPRINT 2 building phase**
 
-b. Integration test results:
+a. Subsystem name: **OUTER BODY**
 
-c. Performance test results:
+b. Fabrication plan: Use of acrylic sheet of 8mm for back panel, 5mm for front panel and 4mm for side panels. Wooden plank for base and top panel.
+
+c. Interaction aspect details: All the panels are attached using L clamps and glue. And back panel and top panel is removable for any repair purpose.
+
+d. Image:
+
+**SPRINT 2 testing phase**
+
+a. Functionality test results: Successful.
+
+b. Integration test results: Successful.
+
+c. Performance test results: Successful.
+
+
