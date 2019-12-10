@@ -54,7 +54,6 @@ b. Fabrication plan: Use of acrylic sheet of 8mm for back panel, 5mm for front p
 
 c. Interaction aspect details: All the panels are attached using L clamps and glue. And back panel and top panel is removable for any repair purpose.
 
-d. Image:
 
 **SPRINT 2 testing phase**
 
