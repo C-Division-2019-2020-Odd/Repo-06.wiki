@@ -45,7 +45,7 @@ b. Integration test results: Successful.
 c. Performance test results: Successful.
 
 
-
+![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/987.png)
 
 
 **SPRINT 2 building phase**
