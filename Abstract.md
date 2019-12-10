@@ -6,7 +6,7 @@
 
 
 
-**Solution **
+**Solution**
 
 
 1.We took help of our guide and teachers for solving the problem in arduino program.
