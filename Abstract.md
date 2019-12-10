@@ -2,7 +2,7 @@
 
 1.We faced problem in writing program according to the working of our clock.
 
-2.Fixing the wheels in the weight place.
+2.Fixing the wheels in the wright place.
 
 
 
