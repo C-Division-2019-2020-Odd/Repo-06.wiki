@@ -12,3 +12,10 @@ Number of motors used in our mechanical clock are listed below:
 |02|1|Between the wheels|Stepper motor|
 |03|1|On side panel|Stepper motor|
 
+**Selected motors with their RPM, Voltage requirement and power consumption**
+
+|S.No|Selected motor type|RPM|Current consumption|Voltage requirement|
+|--|--|--|--|--|
+|01|Stepper motor|15|82mA|5V|
+|02|Stepper motor|15|82mA|5V|
+|03|Stepper motor|15|82mA|5V|
