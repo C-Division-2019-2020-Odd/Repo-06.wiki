@@ -13,8 +13,8 @@ e. Image:
 
 **SPRINT 1 testing phase**
 
-a. Functionality test report:
+a. Functionality test report: Sucessful.
 
 b. Integration test results:
 
-c. Performance test results:
+c. Performance test results: Sucessful.
