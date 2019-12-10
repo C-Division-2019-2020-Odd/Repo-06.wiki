@@ -19,5 +19,11 @@
 **Future scope of the project**
 
 
-Our mechanical clock basically has the digital display.In our clock we have used 3 stepper motors to rotate the wheel as per the delay given in the program. 
+Our mechanical clock basically has the digital display. In our clock we have used 3 stepper motors to rotate the wheel as per the delay given in the program. 
+
+
+
+Our prototype is mechanical clock, it consists of 3 Stepper motors, 3 Stepper drivers, 1 Arduino board and breadboard.
+There are 3 wheels in which one is hour wheel, number is written from 1 to 12 and changes by one unit for every hour. Second wheel is minute wheel, number is written from 0 t0 5 and changes by one unit for every 10 minutes. Third wheel is again the minute wheel, number is written from 0 to 9 and changes by one unit for every one minute.
+
 
