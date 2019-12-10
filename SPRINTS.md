@@ -6,6 +6,10 @@ b. Fabrication plan:
 
 c. Interaction aspects details:
 
+d.Image:
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/sprint%201.iam)
+
 d. Program:#include<Stepper.h>
 const float stepper_rev = 32;
 const float gear_ratio = 64;
