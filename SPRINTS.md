@@ -8,7 +8,7 @@ c. Interaction aspects details:
 
 d.Image:
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/sprint%201.iam)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-06/blob/master/Screenshot%20(2).png)
 
 d. Program:#include<Stepper.h>
 const float stepper_rev = 32;
